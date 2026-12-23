@@ -1,0 +1,19 @@
+{
+  "id": "oeis-a137644",
+  "title": "Mathar’s recurrence for the diagonal binomial sum (OEIS A137644)",
+  "statement": "For each integer $m\\ge 0$, let\n\n$$a(m)=\\sum_{k=0}^{m}\\binom{m+k}{k}\\binom{m+k}{m-k}.$$\n\nTake $\\binom{b}{c}=0$ for $c>b$. Is it true that for every integer $n\\ge 4$ we have $\\sum_{j=0}^{4}P_j(n)a(n-j)=0$, with the following polynomials?\n\n- $P_{0}(n)=45n(n-1)$\n- $P_{1}(n)=-2(157n-66)(n-1)$\n- $P_{2}(n)=12(-3n^2+21n-26)$\n- $P_{3}(n)=-2(14n+3)(n-2)$\n- $P_{4}(n)=-4(2n-5)(n-3)$",
+  "why_open": "R. J. Mathar conjectured this recurrence on 11 December 2026 in the Formula section of Paul D. Hanna’s OEIS A137644. The entry gives a diagonal of a rational function and an implicit generating function. Those descriptions do not by themselves verify the four specific lags and their polynomial coefficients. The current entry still labels this exact identity a conjecture. I found no previous resolution when I took up the problem. My accompanying Lean proof is linked in the proposal PR for review.",
+  "references": [
+    "https://oeis.org/A137644",
+    "https://oeis.org/history?seq=A137644"
+  ],
+  "fields": [
+    "Combinatorics",
+    "Sequences & Series"
+  ],
+  "authors": [
+    "R. J. Mathar"
+  ],
+  "year": 2026,
+  "proposer": "EugeneDraitsev"
+}
