@@ -1,0 +1,20 @@
+{
+  "id": "oeis-a321839",
+  "title": "Smirnov’s quartic for ternary words with ordered prefix counts (OEIS A321839)",
+  "statement": "For each integer $n\\ge 3$, let $a(n)$ count length-$n$ words on the ordered alphabet $\\{1,2,3\\}$ in which each letter occurs at least once. For every prefix $z$ (including the entire word), write $N_i(z)$ for the number of occurrences of letter $i$. Require for every pair $3\\ge j>i\\ge 1$ that $N_i(z)=0$ or $N_i(z)\\ge N_j(z)$.\n\nPut $A=\\sum_{n\\ge 3}a(n)x^n$, $D=1-2x$ and $K=(1+x)(1-x)^2$. Does the following identity hold in $\\mathbb{Q}[[x]]$?\n\n$$\\begin{aligned}\n&x^5 D^2 K^4 A^4-2x^3D^2 K^3 L A^3+xDK^2M A^2\\\\\n&\\qquad -DKLN A+x^3 P=0.\n\\end{aligned}$$\n\nThe four polynomials $L,M,N,P$ are given below by their coefficient lists in **ascending** powers of $x$, starting with the constant coefficient.\n\n$$\\begin{aligned}\nL&=(1,1,-5,2,-2,0,3,-2)\n\\end{aligned}$$\n\n$$\\begin{aligned}\nM&=(1,1,-14,4,47,-59,56,-101,\\\\\n&\\quad 66,36,-113,137,-75,-34,64,-24)\n\\end{aligned}$$\n\n$$\\begin{aligned}\nN&=(1,-1,-8,10,15,-22,-35,84,\\\\\n&\\quad -56,-29,89,-68,-4,36,-16)\n\\end{aligned}$$\n\n$$\\begin{aligned}\nP&=(6,-6,-79,150,236,-880,486,1229,\\\\\n&\\quad -2065,-137,3804,-4239,-542,6059,-6085,456,\\\\\n&\\quad 4755,-4806,1103,1880,-1953,512,344,-288,\\\\\n&\\quad 64)\n\\end{aligned}$$",
+  "why_open": "Mikhail Smirnov proposed this specific quartic on 23 November 2026 in Alois P. Heinz’s OEIS A321839. In the entry history he explains that he guessed it from the table and checked all 2,100 terms without a proof. The linked order-seven recurrence by Václav Kotešovec is a different assertion. The entry still lists the equation as a conjecture. I found no previous resolution when I started this work. My new Lean proof from the word definition is linked in the proposal PR for review.",
+  "references": [
+    "https://oeis.org/A321839",
+    "https://oeis.org/A321839/a321839_1.txt",
+    "https://oeis.org/history?seq=A321839"
+  ],
+  "fields": [
+    "Combinatorics",
+    "Sequences & Series"
+  ],
+  "authors": [
+    "Mikhail Smirnov"
+  ],
+  "year": 2026,
+  "proposer": "EugeneDraitsev"
+}
